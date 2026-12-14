@@ -8,6 +8,12 @@
 </head>
 <body>
   <main class="site-shell">
+    <div class="site-toolbar">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"></path></svg>
+      </button>
+    </div>
     <section class="hero" aria-labelledby="name">
       <div class="hero-copy">
         <p class="eyebrow">Computer Science · Princeton University</p>
@@ -50,7 +56,7 @@
       <div class="research-item">
         <p class="research-label">Summer 2026</p>
         <div class="research-copy">
-          <p>Somewhere along the way, my fascination with uncertainty acquired a slightly more personal dimension. After a few years in the quaint little town of Princeton, I'd grown somewhat restless with the predictability of it all. I spent the summer of 2026 in Boston interning at Basis, where, having introduced a fair amount of uncertainty into my life (some of it admittedly not of my own making), I found myself quite preoccupied with restoring a sense of predictability. Friston would probably have something to say about this.</p>
+          <p>Somewhere along the way, my fascination with uncertainty acquired a slightly more personal dimension. After a few years in the quaint little town of Princeton, I'd grown somewhat restless with the predictability of it all. I spent the summer of 2026 in Boston <a href="https://www.basis.ai/">interning at Basis</a>, where, having introduced a fair amount of uncertainty into my life (some of it admittedly not of my own making), I found myself quite preoccupied with restoring a sense of predictability. Friston would probably have something to say about all this...</p>
           <p>By day, I attempted to make sense of the social lives of gerbils; by night, I was entirely at the mercy of the World Cup (which included the rather surreal experience of seeing Mbappé in the flesh). At Basis, my interests in latent inference and dynamical systems took a more empirical turn. I developed structured probabilistic models to infer latent social dynamics and multi-agent interactions from naturalistic video and acoustic recordings. Working with these data, I became particularly interested in how the structure of missing observations, rather than simply their prevalence, affects the recovery of latent dynamics. Having spent much of my PhD asking how we might learn more efficiently, I was now also confronted with the question of what was possible to learn in the first place: how does the structure of partial observability constrain what we can learn about a dynamical system?</p>
         </div>
       </div>
@@ -74,5 +80,22 @@
 
     <footer>Last updated: December 2026</footer>
   </main>
+  <script>
+    const themeToggle = document.querySelector('.theme-toggle');
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+    themeToggle.addEventListener('click', () => {
+      const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = nextTheme;
+      localStorage.setItem('theme', nextTheme);
+      const label = nextTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+      themeToggle.setAttribute('aria-label', label);
+      themeToggle.title = label;
+    });
+    const currentTheme = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+    const initialLabel = currentTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+    themeToggle.setAttribute('aria-label', initialLabel);
+    themeToggle.title = initialLabel;
+  </script>
 </body>
 </html>
