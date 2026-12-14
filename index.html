@@ -1,66 +1,78 @@
 <!DOCTYPE html>
-<meta charset="utf-8">
+<html lang="en">
 <head>
-  <!-- <link rel="icon" href="mepics/logo.png" tleype="image/gif" > -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="style.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
   <title>Anushri Arora</title>
 </head>
 <body>
-  <div class="table">
-    <div class="row">
-      <div class="col-8">
-        <h1 style="margin-top: 0;">Anushri Arora</h1>
-        I'm a fourth-year PhD candidate in Computer Science at Princeton University, working with <a href="https://pillowlab.princeton.edu/jpillow/">Jonathan Pillow</a>. I also frequently collaborate with <a href="https://psychology.princeton.edu/people/nathaniel-daw">Nathaniel Daw</a> and <a href="https://ben-eysenbach.github.io/">Benjamin Eysenbach</a>.
-        <br><br>
-        My research is centered around a key question: <strong>How can intelligent systems learn interpretable representations of a complex, dynamical world and leverage them for inference, prediction, and decision-making under uncertainty?</strong>
-        <br><br>
-        In attempting to answer this mouthful of a question, I've managed to accumulate a few others:
-        <ul>
-          <li>Given a desired computation, how can we design a neural network that implements it? Conversely, given an architecture and a learning objective, what representations and computations emerge?</li>
-          <li>When our observations of the world are noisy and incomplete, what can we infer about its underlying dynamics? How should we interact with it to resolve uncertainty and acquire information efficiently?</li>
-          <li>What should an intelligent system remember about its past and predict about its future? How can predictive representations support planning, deep exploration, and continual adaptation in partially observable and non-stationary environments?</li>
-          <li>How do learning objectives, such as those arising from contrastive and goal-conditioned reinforcement learning, shape the representations and dynamical computations underlying intelligent behavior?</li>
-        </ul>
-        My attempts to answer these questions have taken me through dynamical systems, Bayesian inference, information theory, and reinforcement learning — fields that, despite their somewhat different vocabularies, often seem to be wrestling with fundamentally similar problems!
-        <br><br>
-        I began my PhD by investigating the relationship between neural network architecture and dynamical computation. This led me to develop theory-driven training algorithms for low-rank recurrent neural networks, and subsequently to questions about their inductive biases, uncertainty quantification, and how one might efficiently learn their dynamics through targeted interventions.
-        <br><br>
-        More recently, I've become interested in what an intelligent agent ought to learn in advance and what it should leave to inference and planning at test time. Drawing on ideas from successor representations, Bayesian inference, and meta-RL, I'm investigating how agents can reuse acquired knowledge, engage in deep exploration, and adapt to changing environments without having to relearn everything from scratch. A complementary line of work explores how predictive representations emerge through contrastive and goal-conditioned RL, and how their associated computations are realized through neural dynamics.
-        <br><br>
-        Somewhere along the way, my fascination with uncertainty acquired a slightly more personal dimension. After a few years in the quaint little town of Princeton, I'd grown somewhat restless with the predictability of it all. I spent the summer of 2026 in Boston interning at Basis, where, having introduced a fair amount of uncertainty into my life (some of it admittedly not of my own making), I found myself quite preoccupied with restoring a sense of predictability. Friston would probably have something to say about this.
-        <br><br>
-        By day, I attempted to make sense of the social lives of gerbils; by night, I was entirely at the mercy of the World Cup (which included the rather surreal experience of seeing Mbappé in the flesh). At Basis, my interests in latent inference and dynamical systems took a more empirical turn. I developed structured probabilistic models to infer latent social dynamics and multi-agent interactions from naturalistic video and acoustic recordings. Working with these data, I became particularly interested in how the structure of missing observations, rather than simply their prevalence, affects the recovery of latent dynamics. Having spent much of my PhD asking how we might learn more efficiently, I was now also confronted with the question of what was possible to learn in the first place: <strong>how does the structure of partial observability constrain what we can learn about a dynamical system?</strong>
-        <br><br>
-        Across these projects, I find myself returning to much the same fascination: the relationship between what a system represents and what it can compute. I'm interested not simply in what information a representation encodes, but in what it allows a system to infer, predict, and do — and, equally, in how these computations can be realized through neural dynamics.
-        <br><br>
-        <strong>Research interests:</strong> Predictive representation learning, reinforcement learning, Bayesian inference, neural computation, dynamical systems, information theory, and control.
-        <br><br>
-        <a href="mailto:aa1698@princeton.edu">Email</a> /
-        <a href="https://scholar.google.com/citations?user=CpdF3rsAAAAJ&hl=en">Google Scholar</a> /
-        <a href="https://github.com/anushri10">GitHub</a> /
-        <a href="https://x.com/arora_anushri">Twitter</a> /
-        <a href="Anushri_Arora_CV_2026.pdf">CV</a>
+  <main class="site-shell">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow">Computer Science · Princeton University</p>
+        <h1 id="name">Anushri Arora</h1>
+        <p class="intro">I'm a fourth-year PhD candidate in Computer Science at Princeton University, working with <a href="https://pillowlab.princeton.edu/jpillow/">Jonathan Pillow</a>. I also frequently collaborate with <a href="https://psychology.princeton.edu/people/nathaniel-daw">Nathaniel Daw</a> and <a href="https://ben-eysenbach.github.io/">Benjamin Eysenbach</a>.</p>
+        <p class="eyebrow thesis-label">My research is centered around a key question:</p>
+        <p class="thesis">How can intelligent systems learn interpretable representations of a complex, dynamical world and leverage them for inference, prediction, and decision-making under uncertainty?</p>
+        <nav class="profile-links" aria-label="Profile links">
+          <a href="mailto:aa1698@princeton.edu">Email</a>
+          <a href="https://scholar.google.com/citations?user=CpdF3rsAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://github.com/anushri10">GitHub</a>
+          <a href="https://x.com/arora_anushri">Twitter</a>
+          <a href="Anushri_Arora_CV_2026.pdf">CV</a>
+        </nav>
       </div>
-      <div class="col-4">
-        <img src="mepics/arora_anushri.png">
+      <img class="portrait" src="mepics/arora_anushri.png" alt="Anushri Arora">
+    </section>
+
+    <section class="section questions" aria-labelledby="questions-title">
+      <h2 class="eyebrow section-heading" id="questions-title">In attempting to answer this mouthful of a question, I've managed to accumulate a few others:</h2>
+      <ul class="question-list">
+        <li>Given a desired computation, how can we design a neural network that implements it? Conversely, given an architecture and a learning objective, what representations and computations emerge?</li>
+        <li>When our observations of the world are noisy and incomplete, what can we infer about its underlying dynamics? How should we interact with it to resolve uncertainty and acquire information efficiently?</li>
+        <li>What should an intelligent system remember about its past and predict about its future? How can predictive representations support planning, deep exploration, and continual adaptation in partially observable and non-stationary environments?</li>
+        <li>How do learning objectives, such as those arising from contrastive and goal-conditioned reinforcement learning, shape the representations and dynamical computations underlying intelligent behavior?</li>
+      </ul>
+      <p>My attempts to answer these questions have taken me through dynamical systems, Bayesian inference, information theory, and reinforcement learning — fields that, despite their somewhat different vocabularies, often seem to be wrestling with fundamentally similar problems!</p>
+    </section>
+
+    <section class="section research" aria-labelledby="research-title">
+      <h2 class="eyebrow section-heading" id="research-title">Research journey</h2>
+      <div class="research-item">
+        <p class="research-label">Early PhD</p>
+        <div class="research-copy"><p>I began my PhD by investigating the relationship between neural network architecture and dynamical computation. This led me to develop theory-driven training algorithms for low-rank recurrent neural networks, and subsequently to questions about their inductive biases, uncertainty quantification, and how one might efficiently learn their dynamics through targeted interventions.</p></div>
       </div>
-    </div>
-    <div class="row">
-      <div class="col-12">
-        <h2>News: </h2>
-        • Dec 2026: Work on active learning for low-rank recurrent neural networks was accepted to COSYNE 2027.
-        <br><br>
-        • Dec 2026: My internship work, <a href="https://openreview.net/forum?id=tNpe9qA5vN">A Continuous-Discrete Switching Dynamical Model for Multi-Agent Interactions</a>, was accepted to the AI for Stochastic Dynamics workshop at NeurIPS 2026 in Sydney, where I'm scheduled to present.
-        <br><br>
-        • July 2026: Co-authored work on active learning for learning non-linear dynamics was accepted to CDC 2026.
-        <br><br>
-        • Dec 2025: I presented my first PhD paper at NeurIPS 2025:
-        <a href="https://openreview.net/pdf?id=dpvX74dPWl">Efficient Training of Minimal and Maximal Low-Rank Recurrent Neural Networks</a>
-        <br>
-        Anushri Arora, Jonathan Pillow
-        <br><br>
+      <div class="research-item">
+        <p class="research-label">Current interests</p>
+        <div class="research-copy"><p>More recently, I've become interested in what an intelligent agent ought to learn in advance and what it should leave to inference and planning at test time. Drawing on ideas from successor representations, Bayesian inference, and meta-RL, I'm investigating how agents can reuse acquired knowledge, engage in deep exploration, and adapt to changing environments without having to relearn everything from scratch. A complementary line of work explores how predictive representations emerge through contrastive and goal-conditioned RL, and how their associated computations are realized through neural dynamics.</p></div>
       </div>
-    </div>
-  </div>
+      <div class="research-item">
+        <p class="research-label">Summer 2026</p>
+        <div class="research-copy">
+          <p>Somewhere along the way, my fascination with uncertainty acquired a slightly more personal dimension. After a few years in the quaint little town of Princeton, I'd grown somewhat restless with the predictability of it all. I spent the summer of 2026 in Boston interning at Basis, where, having introduced a fair amount of uncertainty into my life (some of it admittedly not of my own making), I found myself quite preoccupied with restoring a sense of predictability. Friston would probably have something to say about this.</p>
+          <p>By day, I attempted to make sense of the social lives of gerbils; by night, I was entirely at the mercy of the World Cup (which included the rather surreal experience of seeing Mbappé in the flesh). At Basis, my interests in latent inference and dynamical systems took a more empirical turn. I developed structured probabilistic models to infer latent social dynamics and multi-agent interactions from naturalistic video and acoustic recordings. Working with these data, I became particularly interested in how the structure of missing observations, rather than simply their prevalence, affects the recovery of latent dynamics. Having spent much of my PhD asking how we might learn more efficiently, I was now also confronted with the question of what was possible to learn in the first place: how does the structure of partial observability constrain what we can learn about a dynamical system?</p>
+        </div>
+      </div>
+      <div class="research-item research-theme">
+        <p class="research-label">Research theme</p>
+        <div class="research-copy"><p>Across these projects, I find myself returning to much the same fascination: the relationship between what a system represents and what it can compute. I'm interested not simply in what information a representation encodes, but in what it allows a system to infer, predict, and do — and, equally, in how these computations can be realized through neural dynamics.</p></div>
+      </div>
+      <p class="interests"><strong>Research interests</strong> · Predictive representation learning, reinforcement learning, Bayesian inference, neural computation, dynamical systems, and information theory.</p>
+    </section>
+
+    <section class="section news" aria-labelledby="news-title">
+      <p class="eyebrow">Updates</p>
+      <h2 id="news-title">News</h2>
+      <ul class="news-list">
+        <li><time>Dec 2026</time><span>Work on active learning for low-rank recurrent neural networks was accepted to COSYNE 2027.</span></li>
+        <li><time>Dec 2026</time><span>My internship work, <a href="https://openreview.net/forum?id=tNpe9qA5vN"><em>A Continuous-Discrete Switching Dynamical Model for Multi-Agent Interactions</em></a>, was accepted to the AI for Stochastic Dynamics workshop at NeurIPS 2026 in Sydney, where I'm scheduled to present.</span></li>
+        <li><time>July 2026</time><span>Co-authored work on <a href="https://arxiv.org/abs/2609.36712">active learning for learning non-linear dynamics</a> was accepted to CDC 2026.</span></li>
+        <li><time>Dec 2025</time><span>I presented my first PhD paper at NeurIPS 2025: <a href="https://openreview.net/pdf?id=dpvX74dPWl"><em>Efficient Training of Minimal and Maximal Low-Rank Recurrent Neural Networks</em></a>. With Jonathan Pillow.</span></li>
+      </ul>
+    </section>
+
+    <footer>Last updated: December 2026</footer>
+  </main>
 </body>
+</html>
